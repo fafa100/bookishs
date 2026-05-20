@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - 404 | Backyard Chicken Guide</title>
+    <meta name="description" content="Sorry, the page you're looking for can't be found. Use our navigation or search to find what you need.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://www.backyardchickenguide.com/404.html">
+
+    <meta property="og:title" content="Page Not Found - 404 | Backyard Chicken Guide">
+    <meta property="og:description" content="Sorry, the page you're looking for can't be found.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.backyardchickenguide.com/404.html">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Page Not Found - 404">
+    <meta name="twitter:description" content="The page you're looking for can't be found.">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .error-page {
+            text-align: center;
+            padding: 3rem 1rem;
+            min-height: 50vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .error-code {
+            font-size: 7rem;
+            font-weight: 800;
+            color: #9B2C2C;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 0 #F5EDE0, 4px 4px 0 rgba(0,0,0,0.05);
+        }
+
+        .error-emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .error-page h1 {
+            font-size: 1.6rem;
+            margin-bottom: 0.8rem;
+            border: none;
+        }
+
+        .error-page p {
+            font-size: 1rem;
+            color: #6B5A4A;
+            max-width: 500px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .error-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: center;
+            margin: 1.5rem 0 2.5rem;
+        }
+
+        .error-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 0.8rem;
+            max-width: 600px;
+            width: 100%;
+            text-align: left;
+        }
+
+        .error-links a {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.7rem 1rem;
+            background: #fff;
+            border-radius: 6px;
+            border: 1px solid #EDE8E0;
+            font-size: 0.9rem;
+            color: #3D2E1E;
+            transition: all 0.2s;
+        }
+        .error-links a:hover {
+            border-color: #9B2C2C;
+            background: #FFF5EE;
+            text-decoration: none;
+        }
+
+        .search-box {
+            display: flex;
+            max-width: 400px;
+            width: 100%;
+            margin: 1rem auto;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 0.7rem 1rem;
+            border: 2px solid #E0D5C5;
+            border-right: none;
+            border-radius: 6px 0 0 6px;
+            font-size: 0.95rem;
+            outline: none;
+            font-family: 'Inter', sans-serif;
+            color: #3D2E1E;
+            background: #fff;
+            transition: border-color 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: #9B2C2C;
+        }
+
+        .search-box button {
+            padding: 0.7rem 1.2rem;
+            background: #9B2C2C;
+            color: #fff;
+            border: none;
+            border-radius: 0 6px 6px 0;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            transition: background 0.2s;
+        }
+
+        .search-box button:hover {
+            background: #7B1C1C;
+        }
+
+        @media (max-width: 700px) {
+            .error-code { font-size: 5rem; }
+            .error-emoji { font-size: 3rem; }
+            .error-page h1 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+    <div class="wrapper">
+        <a href="/" class="logo">
+            <span class="logo-icon">🐔</span>
+            <span>Backyard Chicken Guide</span>
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+        <nav class="main-nav" role="navigation" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="guide.html">Beginner's Guide</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="coop.html">Coop Building</a>
+            <a href="feeding.html">Feeding</a>
+            <a href="health.html">Health</a>
+            <a href="eggs.html">Eggs</a>
+        </nav>
+    </div>
+</header>
+
+<main role="main">
+    <div class="wrapper">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span class="sep">›</span>
+            <span>404 - Page Not Found</span>
+        </nav>
+
+        <div class="error-page">
+            <span class="error-emoji">🐓❓</span>
+            <div class="error-code">404</div>
+            <h1>This Chicken Got Loose!</h1>
+            <p>Sorry, we couldn't find the page you're looking for. The link may be broken or the URL might be misspelled. No worries — let's get you back on track:</p>
+
+            <!-- Search -->
+            <div class="search-box" role="search">
+                <input type="text" id="searchInput" placeholder="Search chicken topics..." aria-label="Search" autocomplete="off" autofocus>
+                <button onclick="doSearch()">Search</button>
+            </div>
+
+            <div class="error-actions">
+                <a href="/" class="btn btn-primary">🏠 Return Home</a>
+                <a href="guide.html" class="btn btn-secondary">📖 Beginner's Guide</a>
+            </div>
+
+            <h2 style="border:none; font-size:1rem; margin:0.5rem 0;">💡 Popular Guides</h2>
+            <div class="error-links">
+                <a href="guide.html">📖 Beginner's Guide</a>
+                <a href="breeds.html">🐓 Chicken Breeds</a>
+                <a href="coop.html">🏠 Coop Building</a>
+                <a href="feeding.html">🌾 Feeding &amp; Care</a>
+                <a href="health.html">💊 Health &amp; Disease</a>
+                <a href="eggs.html">🥚 Eggs &amp; Nutrition</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+    <div class="wrapper">
+        <div>
+            <h4>🐔 Backyard Chicken Guide</h4>
+            <p>Your trusted resource for raising happy, healthy backyard chickens.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="guide.html">Beginner's Guide</a></li>
+                <li><a href="breeds.html">Chicken Breeds</a></li>
+                <li><a href="coop.html">Coop Building</a></li>
+                <li><a href="feeding.html">Feeding &amp; Care</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Resources</h4>
+            <ul>
+                <li><a href="health.html">Health &amp; Disease</a></li>
+                <li><a href="eggs.html">Eggs &amp; Nutrition</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>About</h4>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="#">Advertise</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <p>&copy; 2026 Backyard Chicken Guide. All rights reserved.</p>
+</div>
+
+<button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+
+<script src="js/script.js"></script>
+<script>
+function doSearch() {
+    var query = document.getElementById('searchInput').value.trim().toLowerCase();
+    if (!query) return;
+
+    var pages = {
+        'beginner': 'guide.html', 'start': 'guide.html', 'getting started': 'guide.html', 'new': 'guide.html',
+        'breed': 'breeds.html', 'rhode island': 'breeds.html', 'silkie': 'breeds.html', 'leghorn': 'breeds.html', 'plymouth': 'breeds.html',
+        'coop': 'coop.html', 'build': 'coop.html', 'diy': 'coop.html', 'construction': 'coop.html',
+        'feed': 'feeding.html', 'food': 'feeding.html', 'care': 'feeding.html', 'treat': 'feeding.html',
+        'health': 'health.html', 'sick': 'health.html', 'disease': 'health.html', 'injury': 'health.html', 'medicine': 'health.html',
+        'egg': 'eggs.html', 'storage': 'eggs.html', 'cook': 'eggs.html', 'recipe': 'eggs.html', 'boiled': 'eggs.html',
+        'color': 'articles/why-are-eggs-different-colors.html', 'blue egg': 'articles/why-are-eggs-different-colors.html',
+        'treat': 'articles/chicken-treats-guide.html', 'snack': 'articles/chicken-treats-guide.html', 'mealworm': 'articles/chicken-treats-guide.html',
+        'ventilation': 'articles/chicken-coop-ventilation.html', 'airflow': 'articles/chicken-coop-ventilation.html', 'ammonia': 'articles/chicken-coop-ventilation.html',
+        'predator': 'articles/predator-proof-coop.html', 'raccoon': 'articles/predator-proof-coop.html', 'hawk': 'articles/predator-proof-coop.html',
+        'coccidiosis': 'articles/coccidiosis-in-chickens.html', 'diarrhea': 'articles/coccidiosis-in-chickens.html',
+        'bumblefoot': 'articles/bumblefoot-treatment.html', 'limping': 'articles/bumblefoot-treatment.html',
+        'respiratory': 'articles/chicken-respiratory-disease.html', 'sneeze': 'articles/chicken-respiratory-disease.html', 'cough': 'articles/chicken-respiratory-disease.html',
+        'rhode island': 'articles/rhode-island-red.html', 'silkie': 'articles/silkie-chicken.html', 'leghorn': 'articles/leghorn-chicken.html',
+        '404': '404.html', 'lost': '404.html'
+    };
+
+    for (var key in pages) {
+        if (query.indexOf(key) !== -1) {
+            window.location.href = pages[key];
+            return;
+        }
+    }
+
+    window.location.href = 'guide.html';
+}
+
+document.getElementById('searchInput').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+        doSearch();
+    }
+});
+</script>
+
+</body>
+</html>

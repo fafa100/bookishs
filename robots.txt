@@ -1,0 +1,8 @@
+# robots.txt - Backyard Chicken Guide
+# Allow all search engines to crawl all pages
+# BackyardChickenGuide.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.backyardchickenguide.com/sitemap.xml
