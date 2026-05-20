@@ -52,9 +52,9 @@ const ADSENSE_CONFIG = {
     // Manual ad slot IDs (create these in your AdSense dashboard)
     // Leave empty to use Auto Ads only
     adSlots: {
-        banner:  'ca-pub-1251917968175893/5536536356',  // Ad unit ID for banner placement
-        inline:  'ca-pub-1251917968175893/2718801322',  // Ad unit ID for in-content placement
-        sidebar: 'ca-pub-1251917968175893/1626422956'   // Ad unit ID for sidebar placement
+        banner:  'ca-app-pub-1251917968175893/5536536356',  // Ad unit ID for banner placement
+        inline:  'ca-app-pub-1251917968175893/2718801322',  // Ad unit ID for in-content placement
+        sidebar: 'ca-app-pub-1251917968175893/1626422956'   // Ad unit ID for sidebar placement
     }
 };
 
@@ -166,7 +166,6 @@ function initAds() {
             slot.style.border = 'none';
             slot.style.background = 'transparent';
             slot.style.padding = '0';
-            slot.style.minHeight = '0';
 
             var ins = document.createElement('ins');
             ins.className = 'adsbygoogle';
