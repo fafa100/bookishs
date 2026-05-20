@@ -52,9 +52,9 @@ const ADSENSE_CONFIG = {
     // Manual ad slot IDs (create these in your AdSense dashboard)
     // Leave empty to use Auto Ads only
     adSlots: {
-        banner:  '',  // Ad unit ID for banner placement
-        inline:  '',  // Ad unit ID for in-content placement
-        sidebar: ''   // Ad unit ID for sidebar placement
+        banner:  'ca-pub-1251917968175893',  // Ad unit ID for banner placement
+        inline:  'ca-pub-1251917968175893',  // Ad unit ID for in-content placement
+        sidebar: 'ca-pub-1251917968175893'   // Ad unit ID for sidebar placement
     }
 };
 
